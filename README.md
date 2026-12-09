@@ -43,6 +43,7 @@ Then: **fix it, prove it, prevent it.**
 | 6 | [ep06-permission-denied](ep06-permission-denied) | One line, `USER app`, and the app can't read its own settings, save its uploads or write to its volume |
 | 7 | [ep07-changes-dont-show](ep07-changes-dont-show) | You ship version 2, and the website keeps showing version 1. Then a rebuild updates only half of it |
 | 8 | [ep08-build-fails](ep08-build-fails) | A build that fails three times in a row, and then builds green and still won't start |
+| 9 | [ep09-restart-health](ep09-restart-health) | Compose waits for "healthy" and gets it upside down: a service stuck in a restart loop passes, and one that works is "unhealthy" |
 
 A new lab arrives with every episode.
 
