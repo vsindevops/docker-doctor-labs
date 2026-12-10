@@ -1,0 +1,8 @@
+name: nightshift
+
+services:
+  nurse:
+    image: python:3.12-slim
+    command: sh /app/start.sh
+    volumes:
+      - ./app:/app:ro

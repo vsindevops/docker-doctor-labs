@@ -44,6 +44,7 @@ Then: **fix it, prove it, prevent it.**
 | 7 | [ep07-changes-dont-show](ep07-changes-dont-show) | You ship version 2, and the website keeps showing version 1. Then a rebuild updates only half of it |
 | 8 | [ep08-build-fails](ep08-build-fails) | A build that fails three times in a row, and then builds green and still won't start |
 | 9 | [ep09-restart-health](ep09-restart-health) | Compose waits for "healthy" and gets it upside down: a service stuck in a restart loop passes, and one that works is "unhealthy" |
+| 10 | [ep10-stop-signals](ep10-stop-signals) | `docker stop` takes seconds, the exit code is 137, and the app never writes its last line. It wasn't out of memory |
 
 A new lab arrives with every episode.
 
