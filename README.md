@@ -45,6 +45,7 @@ Then: **fix it, prove it, prevent it.**
 | 8 | [ep08-build-fails](ep08-build-fails) | A build that fails three times in a row, and then builds green and still won't start |
 | 9 | [ep09-restart-health](ep09-restart-health) | Compose waits for "healthy" and gets it upside down: a service stuck in a restart loop passes, and one that works is "unhealthy" |
 | 10 | [ep10-stop-signals](ep10-stop-signals) | `docker stop` takes seconds, the exit code is 137, and the app never writes its last line. It wasn't out of memory |
+| 11 | [ep11-disk-full](ep11-disk-full) | `No space left on device`, while the computer has plenty of free space. And deleting the big file frees nothing |
 
 A new lab arrives with every episode.
 
