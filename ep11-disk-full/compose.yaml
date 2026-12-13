@@ -1,0 +1,14 @@
+name: xray
+
+services:
+  scanner:
+    image: python:3.12-slim
+    command: python /app/scanner.py
+    environment:
+      LOG_FILE: /scans/scanner.log
+    volumes:
+      - ./app:/app:ro
+      - type: tmpfs           # the scans disk: 5 MB, in memory
+        target: /scans
+        tmpfs:
+          size: 5m
