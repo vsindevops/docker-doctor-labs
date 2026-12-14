@@ -1,0 +1,29 @@
+name: pharmacy
+
+services:
+  registry:                        # the hospital's own image registry, on this computer only
+    image: registry:3
+    ports:
+      - "127.0.0.1:5001:5000"      # not 5000: on a Mac, AirPlay uses port 5000
+    tmpfs:
+      - /var/lib/registry          # images are kept in memory, and go away with the registry
+
+  locked:                          # the hospital's locked registry: staff only
+    image: registry:3
+    ports:
+      - "127.0.0.1:5002:5000"
+    tmpfs:
+      - /var/lib/registry
+    environment:
+      REGISTRY_AUTH: htpasswd
+      REGISTRY_AUTH_HTPASSWD_REALM: hospital staff
+      REGISTRY_AUTH_HTPASSWD_PATH: /auth/htpasswd
+    volumes:
+      - ./locked:/auth:ro          # one staff account; nobody knows its password, on purpose
+
+  web:                             # the pharmacy's order page
+    image: ngnix:1.30-alpine
+    ports:
+      - "127.0.0.1:8012:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
