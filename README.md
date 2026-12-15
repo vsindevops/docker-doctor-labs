@@ -47,8 +47,9 @@ Then: **fix it, prove it, prevent it.**
 | 10 | [ep10-stop-signals](ep10-stop-signals) | `docker stop` takes seconds, the exit code is 137, and the app never writes its last line. It wasn't out of memory |
 | 11 | [ep11-disk-full](ep11-disk-full) | `No space left on device`, while the computer has plenty of free space. And deleting the big file frees nothing |
 | 12 | [ep12-pull-push](ep12-pull-push) | `pull access denied`, and nothing is locked. Then the page runs, but the registry it should come from is empty |
+| 13 | [ep13-the-incident](ep13-the-incident) | The finale: one pull request, five good ideas, and the app is down. Find all five faults, then write the post-mortem |
 
-A new lab arrives with every episode.
+That's the whole series: one lab for each of the thirteen episodes.
 
 ## Stay safe
 
